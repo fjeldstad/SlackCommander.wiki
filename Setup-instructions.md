@@ -33,7 +33,7 @@ These are some brief instructions on how to set up your own instance of SlackCom
   1. Choose **/todo** as command name.
   2. Save the integration.
   3. Under Integration Settings:
-     - Set URL to `https://[yourslackcommander].azurewebsites.net`
+     - Set URL to `https://[yourslackcommander].azurewebsites.net/todo`
      - Set Method to `POST`.
   4. Save the integration settings.
   5. Copy the token displayed in the right column.
