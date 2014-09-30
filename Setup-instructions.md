@@ -11,7 +11,7 @@ These are some brief instructions on how to set up your own instance of SlackCom
    Call it whatever your like. Note the primary access key under Keys.
 3. **Create an Azure Website.** The free hosting plan is fine. Call it
    whatever you like. Note the website url under Properties (_I recommend_
-   _using https_). It should look like `https://yourslackcommander.azurewebsites.net`
+   _using https_). It should look like `https://[yourslackcommander].azurewebsites.net`
    if you're using the free plan.
 4. Open the Site settings for your Azure Website and scroll down to App settings.
    Add the following setting:
@@ -22,11 +22,21 @@ These are some brief instructions on how to set up your own instance of SlackCom
 
 1. Go to the [Service Integrations page](https://slack.com/services/new) for your Slack team.
 2. Add an [Incoming Webhook](https://slack.com/services/new/incoming-webhook) integration.
-   1. Choose **@slackbot** as the channel. 
-   2. Save the integration.
-   3. Copy the token displayed in the right column.
-   4. Open the Site settings for your Azure Website and scroll down to App settings.
-      Add the following settings:
-      - `slackMessage:responseToken` : `[your token]`
-      - `slackMessage:responseBaseUrl` : `https://[your-team-subdomain].slack.com`
-   6. 
+  1. Choose **@slackbot** as the channel. 
+  2. Save the integration.
+  3. Copy the token displayed in the right column.
+  4. Open the Site settings for your Azure Website and scroll down to App settings.
+     Add the following settings:
+     - `slackMessage:responseToken` : `[your token]`
+     - `slackMessage:responseBaseUrl` : `https://[your-team-subdomain].slack.com`
+3. Add a [Slash Commands](https://slack.com/services/new/slash-commands) integration.
+  1. Choose **/todo** as command name.
+  2. Save the integration.
+  3. Under Integration Settings:
+     - Set URL to `https://[yourslackcommander].azurewebsites.net`
+     - Set Method to `POST`.
+  4. Save the integration settings.
+  5. Copy the token displayed in the right column.
+  6. Open the Site settings for your Azure Website and scroll down to App Settings.
+     Add the following setting:
+     - `todo:slackSlashCommandToken` : `[your token]`
