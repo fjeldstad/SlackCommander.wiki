@@ -40,3 +40,12 @@ These are some brief instructions on how to set up your own instance of SlackCom
   6. Open the Site settings for your Azure Website and scroll down to App Settings.
      Add the following setting:
      - `todo:slackSlashCommandToken` : `[your token]`
+
+
+### Deployment
+
+There are several options for deploying the SlackCommander app to your
+Azure Website, all [described in detail in the Azure documentation](http://azure.microsoft.com/en-us/documentation/articles/web-sites-deploy/).
+If you are familiar with Git and want to customize/extend the SlackCommander
+source code, Git deployment is probably the most convenient option.
+Otherwise, just go with S/FTP.
