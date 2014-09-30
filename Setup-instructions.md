@@ -2,14 +2,14 @@ These are some brief instructions on how to set up your own instance of SlackCom
 
 ### Infrastructure
 
-1. **Get a [Microsoft Azure](http://azure.microsoft.com/) account.** The current version of SlackCommander 
+1. Get a [Microsoft Azure](http://azure.microsoft.com/) account. The current version of SlackCommander 
    uses Azure Storage for persisting todo items, so if you don't want to
    implement your own storage provider this is a requirement. (If you 
    _do_ want to roll your own, have a look at 
    [`ITodoService`](https://github.com/Hihaj/SlackCommander/blob/master/SlackCommander/SlackCommander.Web/Todo/ITodoService.cs).)
-2. **Create an Azure Storage account** from the [Azure portal](https://portal.azure.com).
+2. Create an Azure Storage account from the [Azure portal](https://portal.azure.com).
    Call it whatever your like. Note the primary access key under Keys.
-3. **Create an Azure Website.** The free hosting plan is fine. Call it
+3. Create an Azure Website. The free hosting plan is fine. Call it
    whatever you like. Note the website url under Properties (_I recommend_
    _using https_). It should look like `https://[yourslackcommander].azurewebsites.net`
    if you're using the free plan.
