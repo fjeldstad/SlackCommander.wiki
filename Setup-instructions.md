@@ -48,4 +48,4 @@ There are several options for deploying the SlackCommander app to your
 Azure Website, all [described in detail in the Azure documentation](http://azure.microsoft.com/en-us/documentation/articles/web-sites-deploy/).
 If you are familiar with Git and want to customize/extend the SlackCommander
 source code, Git deployment is probably the most convenient option.
-Otherwise, just go with S/FTP.
+Otherwise, just go with publishing from VisualStudio (WebDeploy) or S/FTP.
